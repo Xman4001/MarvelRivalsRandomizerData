@@ -331,6 +331,13 @@
       "enabled": true
     },
     {
+      "id": "nightcrawler",
+      "name": "Nightcrawler",
+      "roles": ["Strategist"],
+      "image": "nightcrawler.png",
+      "enabled": true
+    },
+    {
       "id": "luna-snow",
       "name": "Luna Snow",
       "roles": ["Strategist"],
